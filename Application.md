@@ -12,4 +12,16 @@
   - Manager (`/app/renderer/manager`)
   - Menu (`/app/renderer/menu`)
 
-    
+## Local/client filesystem
+
+All configuration and data files pertaining to an installed wallet exist in one of the following locations:
+
+- `%APPDATA%` on Windows
+- `~/Library/Application Support` on macOS
+- `$XDG_CONFIG_HOME` or `~/.config` on Linux
+
+Log files will be written to:
+
+- `%USERPROFILE%\AppData\Roaming\Anchor\log.log` on Windows
+- `~/Library/Logs/Anchor/log.log` on macOS
+- `~/.config/Anchor/log.log` on Linux
