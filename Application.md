@@ -3,6 +3,7 @@
 - Electron Processes
   - Main Process (`/app/main/main.dev.js`): The main electron app.
   - Tray (`/app/main/tray`): The system tray icon and event handlers.
+  - Wallet (`/app/main/wallet`): A backend service for storage/retrieval of private keys, as well as transaction signing.
   - Browser Window(s)
     - Anchor (`/app/main/anchor`): Prompt for `steem://` protocol links.
     - Manager (`/app/main/manager`): Configuration, settings, and account management.
